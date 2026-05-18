@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Refreshment Center</string>
+    <string name="tagline">Fresh Shakes &amp; Chaat at Your Doorstep</string>
+    <string name="mapbox_access_token" translatable="false">pk.eyJ1IjoiYXMyOTYiLCJhIjoiY21tOWFhbzdwMDBxZDJzcHNnZ2w4dnU2ZCJ9.DwW0VqFE2FWwyBkP0ItNfg</string>
+
+</resources>

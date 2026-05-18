@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "52994820209",
+    "project_id": "refreshmentcenter-847fc",
+    "storage_bucket": "refreshmentcenter-847fc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:52994820209:android:0331ea431635ef6f6a33d0",
+        "android_client_info": {
+          "package_name": "com.azhar.refreshmentcenter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOWFTt7obsooRUJXTDZ1D-qJ_eEFYABpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
